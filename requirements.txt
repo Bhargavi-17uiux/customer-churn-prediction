@@ -1,0 +1,14 @@
+# Libraries the project needs. Install with:  pip install -r requirements.txt
+# scikit-learn is pinned to the version that created churn_model.pkl:
+# a saved model should be loaded with the same scikit-learn version it was trained with.
+# If you retrain the notebook yourself (e.g. in Colab), run `import sklearn; print(sklearn.__version__)`
+# and put that version here instead.
+scikit-learn==1.9.1
+pandas
+numpy
+xgboost
+joblib
+matplotlib
+seaborn
+streamlit
+requests

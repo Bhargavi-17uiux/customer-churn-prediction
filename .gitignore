@@ -1,0 +1,9 @@
+predictions.db
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.env
+my_practice.ipynb
+clean_practice.ipynb
+my_churn_model.pkl
+my_app.py       
